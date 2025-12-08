@@ -1,0 +1,14 @@
+Flask==3.0.0
+flask-cors==4.0.0
+Werkzeug==3.0.1
+
+# Optional: For email functionality (uncomment if needed)
+# Flask-Mail==0.9.1
+# python-dotenv==1.0.0
+
+# Optional: For database (uncomment if needed)
+# SQLAlchemy==2.0.23
+# Flask-SQLAlchemy==3.1.1
+
+# Note: gunicorn not needed for Vercel (uses serverless runtime)
+
